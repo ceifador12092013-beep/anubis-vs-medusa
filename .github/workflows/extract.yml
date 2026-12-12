@@ -3,7 +3,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  actions: write
 jobs:
   extract:
     runs-on: ubuntu-latest
@@ -21,15 +20,15 @@ jobs:
           fi
           ls -la /tmp/extract
           test -f /tmp/extract/.github/workflows/render.yml
+          echo "=== DIFF render.yml (atual -> novo do zip) ==="
+          diff -u .github/workflows/render.yml /tmp/extract/.github/workflows/render.yml || true
+          echo "=== FIM DIFF ==="
+          cp /tmp/extract/.github/workflows/render.yml render-novo.yml.txt
           cp -a /tmp/extract/. .
-          rm -f .github/workflows/extract.yml
+          git checkout HEAD -- .github/workflows/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git status --short
           git commit -m "Versao corrigida: cajado na mao, petrificacao progressiva, efeitos por cor, CTA nova (sem audio, 62,5s, legendas)"
           git push
-      - name: Disparar renderizacao da versao corrigida
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run render.yml --ref main
