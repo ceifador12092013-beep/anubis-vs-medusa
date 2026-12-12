@@ -1,0 +1,128 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 4,
+  "background": "#241608",
+  "characters": {
+    "anubis": "anubis.toon.json",
+    "medusa": "medusa.toon.json"
+  },
+  "actors": [
+    {
+      "id": "anubis",
+      "character": "anubis",
+      "x": 310,
+      "y": 1640,
+      "scale": 1.35
+    },
+    {
+      "id": "medusa",
+      "character": "medusa",
+      "x": 770,
+      "y": 1640,
+      "scale": 1.2,
+      "flip": true
+    }
+  ],
+  "props": [
+    {
+      "id": "mirror",
+      "art": "<g>\n<circle r=\"105\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"5\"/>\n<circle r=\"88\" fill=\"#dfe3ea\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<path d=\"M-60 -30 L-10 -70 L30 -20\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.9\" fill=\"none\"/>\n<path d=\"M-20 50 L40 10\" stroke=\"#ffffff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.7\" fill=\"none\"/>\n<circle r=\"105\" fill=\"none\" stroke=\"#8a6d1a\" stroke-width=\"4\" opacity=\"0.5\"/>\n</g>",
+      "x": 430,
+      "y": 1350,
+      "scale": 1,
+      "z": 5
+    }
+  ],
+  "layers": [
+    {
+      "id": "arena",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\">\n<defs>\n  <linearGradient id=\"wall\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0\" stop-color=\"#241608\"/><stop offset=\"0.5\" stop-color=\"#4a2c14\"/>\n    <stop offset=\"1\" stop-color=\"#2c1a0a\"/>\n  </linearGradient>\n  <linearGradient id=\"ground\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0\" stop-color=\"#8a7a5a\"/><stop offset=\"1\" stop-color=\"#5c4f38\"/>\n  </linearGradient>\n  <radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\">\n    <stop offset=\"0.55\" stop-color=\"#0a0614\" stop-opacity=\"0\"/>\n    <stop offset=\"1\" stop-color=\"#0a0614\" stop-opacity=\"0.55\"/>\n  </radialGradient>\n  <radialGradient id=\"torchGlow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\">\n    <stop offset=\"0\" stop-color=\"#ff9d00\" stop-opacity=\"0.5\"/>\n    <stop offset=\"1\" stop-color=\"#ff9d00\" stop-opacity=\"0\"/>\n  </radialGradient>\n</defs>\n<rect width=\"1080\" height=\"1260\" fill=\"url(#wall)\"/>\n<circle cx=\"540\" cy=\"330\" r=\"180\" fill=\"#ff9d00\" opacity=\"0.10\"/>\n<circle cx=\"540\" cy=\"330\" r=\"120\" fill=\"#ffd23f\" opacity=\"0.12\"/>\n<polygon points=\"380,430 700,430 660,210 420,210\" fill=\"#160b02\" stroke=\"#241f2e\" stroke-width=\"6\"/>\n<polygon points=\"430,430 650,430 620,250 460,250\" fill=\"#3a2410\"/>\n<polygon points=\"500,430 580,430 560,300 520,300\" fill=\"#ffd23f\" opacity=\"0.85\"/>\n<polygon points=\"540,300 580,430 500,430\" fill=\"#c9a227\"/>\n<rect x=\"0\" y=\"470\" width=\"1080\" height=\"70\" fill=\"#1d2f5e\" opacity=\"0.55\"/>\n<g transform=\"translate(40 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"0\" rx=\"16\" ry=\"9\"/><circle cx=\"0\" cy=\"0\" r=\"4\" fill=\"#c9a227\"/><path d=\"M-16 6 L16 6\"/></g><g transform=\"translate(88 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"-8\" rx=\"6\" ry=\"9\"/><path d=\"M0 1 L0 16 M-9 6 L9 6\"/></g><g transform=\"translate(136 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-10 14 L-6 -12 L4 -12 L8 14 M-6 -4 L4 -4\"/></g><g transform=\"translate(184 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-14 -6 Q-7 -12 0 -6 Q7 0 14 -6 M-14 6 Q-7 0 0 6 Q7 12 14 6\"/></g><g transform=\"translate(232 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"0\" cy=\"0\" r=\"11\"/><g><path d=\"M0 -18 L0 -12 M0 12 L0 18 M-18 0 L-12 0 M12 0 L18 0\"/></g></g><g transform=\"translate(300 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"0\" rx=\"16\" ry=\"9\"/><circle cx=\"0\" cy=\"0\" r=\"4\" fill=\"#c9a227\"/><path d=\"M-16 6 L16 6\"/></g><g transform=\"translate(348 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"-8\" rx=\"6\" ry=\"9\"/><path d=\"M0 1 L0 16 M-9 6 L9 6\"/></g><g transform=\"translate(396 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-10 14 L-6 -12 L4 -12 L8 14 M-6 -4 L4 -4\"/></g><g transform=\"translate(444 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-14 -6 Q-7 -12 0 -6 Q7 0 14 -6 M-14 6 Q-7 0 0 6 Q7 12 14 6\"/></g><g transform=\"translate(492 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"0\" cy=\"0\" r=\"11\"/><g><path d=\"M0 -18 L0 -12 M0 12 L0 18 M-18 0 L-12 0 M12 0 L18 0\"/></g></g><g transform=\"translate(560 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"0\" rx=\"16\" ry=\"9\"/><circle cx=\"0\" cy=\"0\" r=\"4\" fill=\"#c9a227\"/><path d=\"M-16 6 L16 6\"/></g><g transform=\"translate(608 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"-8\" rx=\"6\" ry=\"9\"/><path d=\"M0 1 L0 16 M-9 6 L9 6\"/></g><g transform=\"translate(656 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-10 14 L-6 -12 L4 -12 L8 14 M-6 -4 L4 -4\"/></g><g transform=\"translate(704 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-14 -6 Q-7 -12 0 -6 Q7 0 14 -6 M-14 6 Q-7 0 0 6 Q7 12 14 6\"/></g><g transform=\"translate(752 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"0\" cy=\"0\" r=\"11\"/><g><path d=\"M0 -18 L0 -12 M0 12 L0 18 M-18 0 L-12 0 M12 0 L18 0\"/></g></g><g transform=\"translate(820 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"0\" rx=\"16\" ry=\"9\"/><circle cx=\"0\" cy=\"0\" r=\"4\" fill=\"#c9a227\"/><path d=\"M-16 6 L16 6\"/></g><g transform=\"translate(868 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"-8\" rx=\"6\" ry=\"9\"/><path d=\"M0 1 L0 16 M-9 6 L9 6\"/></g><g transform=\"translate(916 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-10 14 L-6 -12 L4 -12 L8 14 M-6 -4 L4 -4\"/></g><g transform=\"translate(964 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-14 -6 Q-7 -12 0 -6 Q7 0 14 -6 M-14 6 Q-7 0 0 6 Q7 12 14 6\"/></g><g transform=\"translate(1012 505) scale(1)\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"0\" cy=\"0\" r=\"11\"/><g><path d=\"M0 -18 L0 -12 M0 12 L0 18 M-18 0 L-12 0 M12 0 L18 0\"/></g></g>\n<rect x=\"0\" y=\"540\" width=\"1080\" height=\"10\" fill=\"#c9a227\" opacity=\"0.7\"/>\n<g>\n  <rect x=\"70\" y=\"560\" width=\"110\" height=\"690\" fill=\"#6b532a\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <rect x=\"50\" y=\"540\" width=\"150\" height=\"36\" fill=\"#8a6d3a\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <rect x=\"50\" y=\"1220\" width=\"150\" height=\"30\" fill=\"#8a6d3a\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <path d=\"M95 590 L95 1220 M125 590 L125 1220 M155 590 L155 1220\" stroke=\"#4a3a1a\" stroke-width=\"3\" fill=\"none\"/>\n  <rect x=\"900\" y=\"560\" width=\"110\" height=\"690\" fill=\"#6b532a\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <rect x=\"880\" y=\"540\" width=\"150\" height=\"36\" fill=\"#8a6d3a\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <rect x=\"880\" y=\"1220\" width=\"150\" height=\"30\" fill=\"#8a6d3a\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <path d=\"M925 590 L925 1220 M955 590 L955 1220 M985 590 L985 1220\" stroke=\"#4a3a1a\" stroke-width=\"3\" fill=\"none\"/>\n  <path d=\"M-20 1250 L-10 1080 L60 1060 L70 1250 Z\" fill=\"#cfc8bd\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <path d=\"M1030 1250 L1020 1080 L1090 1060 L1100 1250 Z\" fill=\"#cfc8bd\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n</g>\n<g>\n  <circle cx=\"250\" cy=\"700\" r=\"130\" fill=\"url(#torchGlow)\"/>\n  <circle cx=\"830\" cy=\"700\" r=\"130\" fill=\"url(#torchGlow)\"/>\n  <rect x=\"238\" y=\"700\" width=\"24\" height=\"90\" rx=\"6\" fill=\"#5a3a1a\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  <rect x=\"818\" y=\"700\" width=\"24\" height=\"90\" rx=\"6\" fill=\"#5a3a1a\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  <path d=\"M250,690 C272,650 282,668 276,640 C270,618 258,610 250,596 C242,610 230,618 224,640 C218,668 228,650 250,690 Z\" fill=\"#ff9d00\" stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <path d=\"M250,672 C262,650 266,660 262,644 C258,632 254,626 250,618 C246,626 242,632 238,644 C234,660 238,650 250,672 Z\" fill=\"#ffd23f\"/>\n  <path d=\"M830,690 C852,650 862,668 856,640 C850,618 838,610 830,596 C822,610 810,618 804,640 C798,668 808,650 830,690 Z\" fill=\"#ff9d00\" stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <path d=\"M830,672 C842,650 846,660 842,644 C838,632 834,626 830,618 C826,626 822,632 818,644 C814,660 818,650 830,672 Z\" fill=\"#ffd23f\"/>\n</g>\n<g>\n  <rect x=\"760\" y=\"1010\" width=\"240\" height=\"240\" fill=\"#8a7a5a\" stroke=\"#241f2e\" stroke-width=\"5\"/>\n  <rect x=\"740\" y=\"980\" width=\"280\" height=\"34\" fill=\"#a89f90\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <rect x=\"750\" y=\"1240\" width=\"260\" height=\"26\" fill=\"#6b6252\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <ellipse cx=\"880\" cy=\"1090\" rx=\"70\" ry=\"42\" fill=\"#e8e2d2\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  <path d=\"M830 1080 L880 1040 L930 1080\" stroke=\"#241f2e\" stroke-width=\"3\" fill=\"none\"/>\n  <path d=\"M820 1140 L940 1140 M820 1180 L940 1180\" stroke=\"#6b6252\" stroke-width=\"3\"/>\n</g>\n<rect y=\"1250\" width=\"1080\" height=\"670\" fill=\"url(#ground)\"/>\n<g stroke=\"#43414b\" stroke-width=\"4\">\n  <path d=\"M0 1420 L1080 1400 M0 1590 L1080 1610 M0 1760 L1080 1740\"/>\n  <path d=\"M270 1250 L260 1920 M540 1250 L550 1920 M810 1250 L800 1920\"/>\n</g>\n<g fill=\"#7a6a48\"><polygon points=\"0,1250 270,1250 260,1420 0,1420\"/><polygon points=\"540,1250 810,1250 800,1420 550,1420\"/></g>\n<g fill=\"#857452\"><polygon points=\"270,1420 540,1420 550,1590 260,1590\"/><polygon points=\"810,1590 1080,1610 1080,1740 800,1740\"/></g>\n<ellipse cx=\"540\" cy=\"1560\" rx=\"390\" ry=\"95\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"6\" opacity=\"0.55\"/>\n<ellipse cx=\"540\" cy=\"1560\" rx=\"330\" ry=\"75\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"3\" opacity=\"0.35\"/>\n<g stroke=\"#2c2a31\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\">\n  <polyline points=\"120,1500 200,1560 180,1640 260,1700\"/>\n  <polyline points=\"900,1480 850,1560 880,1660 820,1720\"/>\n  <polyline points=\"420,1800 480,1840 460,1900\"/>\n</g>\n\n<g fill=\"#6b6252\"><polygon points=\"640,1370 680,1360 690,1385 650,1392\"/><polygon points=\"180,1330 215,1325 220,1345 185,1350\"/><polygon points=\"880,1800 920,1790 930,1812 890,1818\"/></g>\n<rect width=\"1080\" height=\"1920\" fill=\"url(#vig)\"/>\n</svg>"
+    },
+    {
+      "id": "txt",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\"><text x=\"540\" y=\"560\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"100\" font-weight=\"900\" letter-spacing=\"2\" fill=\"#ffd23f\" stroke=\"#111111\" stroke-width=\"12\" paint-order=\"stroke\" stroke-linejoin=\"round\">VOCÊ SOBREVIVEU</text></svg>"
+    },
+    {
+      "id": "meter",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\">\n<text x=\"540\" y=\"64\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"34\" font-weight=\"900\" letter-spacing=\"6\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"7\" paint-order=\"stroke\">PEDRA</text>\n<rect x=\"290\" y=\"82\" width=\"500\" height=\"36\" rx=\"18\" fill=\"#000000\" opacity=\"0.55\" stroke=\"#ffffff\" stroke-width=\"4\"/>\n<rect x=\"298\" y=\"90\" width=\"288\" height=\"20\" rx=\"10\" fill=\"#39ff6a\"/>\n<text x=\"810\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"28\" font-weight=\"900\" fill=\"#39ff6a\" stroke=\"#111111\" stroke-width=\"6\" paint-order=\"stroke\">60%</text>\n</svg>"
+    }
+  ],
+  "script": [
+    {
+      "at": 0,
+      "actor": "anubis",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 0,
+      "actor": "medusa",
+      "action": "play",
+      "clip": "power"
+    },
+    {
+      "at": 0.8,
+      "action": "fx",
+      "type": "lightning",
+      "x": 430,
+      "y": 1350,
+      "duration": 0.7,
+      "scale": 1.4
+    },
+    {
+      "at": 0.8,
+      "action": "fx",
+      "type": "impact",
+      "x": 430,
+      "y": 1350,
+      "duration": 0.5,
+      "scale": 1.2
+    },
+    {
+      "at": 0.8,
+      "action": "fx",
+      "type": "stars",
+      "x": 430,
+      "y": 1350,
+      "duration": 0.7,
+      "scale": 1.3
+    },
+    {
+      "at": 0.8,
+      "action": "fx",
+      "type": "burst",
+      "x": 430,
+      "y": 1350,
+      "duration": 0.5,
+      "scale": 1
+    },
+    {
+      "at": 1.2,
+      "actor": "anubis",
+      "action": "walkTo",
+      "x": 520,
+      "y": 1640,
+      "duration": 2,
+      "clip": "walk"
+    },
+    {
+      "at": 1.2,
+      "actor": "medusa",
+      "action": "walkTo",
+      "x": 860,
+      "y": 1640,
+      "duration": 2,
+      "clip": "walk"
+    },
+    {
+      "at": 3.2,
+      "actor": "anubis",
+      "action": "play",
+      "clip": "power"
+    }
+  ]
+}
