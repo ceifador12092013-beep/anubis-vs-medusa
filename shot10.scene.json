@@ -24,7 +24,11 @@
       "x": 770,
       "y": 1640,
       "scale": 1.2,
-      "flip": true
+      "flip": true,
+      "filter": {
+        "saturate": 0.4,
+        "brightness": 0.95
+      }
     }
   ],
   "props": [
@@ -35,6 +39,41 @@
       "y": 1500,
       "scale": 2.2,
       "z": 4
+    },
+    {
+      "id": "crust",
+      "art": "<g stroke=\"#241f2e\" stroke-width=\"5\" stroke-linejoin=\"round\">\n<path d=\"M-58 0 L-46 -150 L-62 -300 L-40 -368 L40 -368 L62 -300 L46 -150 L58 0 Z\" fill=\"#8f8c96\"/>\n<path d=\"M-58 0 L-46 -150 L-10 -150 L-6 0 Z\" fill=\"#7d7a84\"/>\n<path d=\"M10 -368 L40 -368 L62 -300 L46 -150 L14 -150 Z\" fill=\"#a3a0a9\"/>\n<path d=\"M-40 -340 L-128 -430 L-104 -462 L-34 -392 Z\" fill=\"#8f8c96\"/>\n<path d=\"M40 -340 L128 -430 L104 -462 L34 -392 Z\" fill=\"#98959f\"/>\n<circle cx=\"-116\" cy=\"-452\" r=\"17\" fill=\"#7d7a84\"/>\n<circle cx=\"116\" cy=\"-452\" r=\"17\" fill=\"#7d7a84\"/>\n<ellipse cx=\"0\" cy=\"-418\" rx=\"46\" ry=\"56\" fill=\"#9a97a3\"/>\n<g fill=\"#83808b\">\n<path d=\"M-44 -448 C-96 -500 -128 -470 -138 -420 C-104 -438 -84 -420 -70 -398 C-92 -452 -60 -470 -40 -462 Z\"/>\n<path d=\"M44 -448 C96 -500 128 -470 138 -420 C104 -438 84 -420 70 -398 C92 -452 60 -470 40 -462 Z\"/>\n<path d=\"M-30 -466 C-52 -528 -18 -548 0 -520 C18 -548 52 -528 30 -466 C14 -484 -14 -484 -30 -466 Z\"/>\n</g>\n<g fill=\"#6f6c75\"><circle cx=\"-126\" cy=\"-428\" r=\"13\"/><circle cx=\"126\" cy=\"-428\" r=\"13\"/><circle cx=\"-58\" cy=\"-500\" r=\"12\"/><circle cx=\"58\" cy=\"-500\" r=\"12\"/><circle cx=\"0\" cy=\"-522\" r=\"13\"/></g>\n<g stroke=\"#3a3840\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\">\n<path d=\"M-28 -430 L-12 -424 M12 -424 L28 -430\"/>\n<ellipse cx=\"0\" cy=\"-392\" rx=\"11\" ry=\"15\" fill=\"#5c5a63\"/>\n</g>\n<g stroke=\"#45434c\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\">\n<polyline points=\"-20,-360 -6,-300 -26,-238 -8,-170 -22,-96 -10,-20\"/>\n<polyline points=\"-6,-300 34,-268 28,-210\"/>\n<polyline points=\"-26,-238 -52,-206\"/>\n<polyline points=\"30,-350 18,-286 42,-224 26,-150 40,-80\"/>\n<polyline points=\"-40,-120 0,-104 44,-126\"/>\n<polyline points=\"-34,-452 -14,-436 -20,-412\"/>\n<polyline points=\"96,-446 74,-420 82,-392\"/>\n<polyline points=\"-96,-446 -74,-420 -82,-392\"/>\n</g>\n<g fill=\"#b5b2ba\" opacity=\"0.8\"><polygon points=\"-38,-330 -14,-344 -20,-306 -40,-296\"/><polygon points=\"16,-196 40,-210 44,-172 20,-164\"/><polygon points=\"-30,-84 -8,-96 -4,-58 -28,-50\"/></g>\n<ellipse cx=\"0\" cy=\"-2\" rx=\"86\" ry=\"14\" fill=\"#6f6c75\"/>\n</g>",
+      "x": 770,
+      "y": 1640,
+      "scale": [
+        1,
+        0.72
+      ],
+      "z": 6
+    },
+    {
+      "id": "cracks",
+      "art": "<g stroke=\"#2e2c34\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n<polyline points=\"0,-500 -16,-440 8,-392 -12,-330 16,-272 -6,-204 14,-140 -8,-70 4,-8\"/>\n<polyline points=\"8,-392 52,-362 44,-316\"/>\n<polyline points=\"-12,-330 -54,-300 -46,-252\"/>\n<polyline points=\"16,-272 58,-244\"/>\n<polyline points=\"-6,-204 -50,-178\"/>\n<polyline points=\"14,-140 52,-112 44,-66\"/>\n</g>",
+      "x": 770,
+      "y": 1640,
+      "scale": 1,
+      "z": 7
+    },
+    {
+      "id": "fragment",
+      "art": "<g stroke=\"#241f2e\" stroke-width=\"4\" stroke-linejoin=\"round\">\n<polygon points=\"-34,-26 22,-40 40,6 8,38 -30,24\" fill=\"#8f8c96\"/>\n<polygon points=\"-34,-26 22,-40 6,-4 -18,2\" fill=\"#a3a0a9\"/>\n<polyline points=\"-18,2 6,-4 8,38\" fill=\"none\" stroke=\"#45434c\" stroke-width=\"3.5\"/>\n</g>",
+      "x": 838,
+      "y": 1290,
+      "scale": 1,
+      "z": 7
+    },
+    {
+      "id": "stoneDust",
+      "art": "<g>\n<ellipse cx=\"-90\" cy=\"10\" rx=\"70\" ry=\"34\" fill=\"#8a878f\" opacity=\"0.85\"/>\n<ellipse cx=\"0\" cy=\"-16\" rx=\"90\" ry=\"44\" fill=\"#9a97a3\" opacity=\"0.9\"/>\n<ellipse cx=\"95\" cy=\"8\" rx=\"66\" ry=\"30\" fill=\"#8a878f\" opacity=\"0.85\"/>\n<polygon points=\"-40,-30 -20,-55 -5,-32 -25,-20\" fill=\"#6f6c75\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n<polygon points=\"50,-40 70,-62 82,-38 62,-28\" fill=\"#7d7a82\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n<polygon points=\"0,20 18,0 26,22 8,30\" fill=\"#6f6c75\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n</g>",
+      "x": 770,
+      "y": 1580,
+      "scale": 1.4,
+      "z": 7
     }
   ],
   "layers": [
@@ -55,25 +94,30 @@
     {
       "at": 0,
       "actor": "anubis",
-      "action": "play",
-      "clip": "idle"
+      "action": "face",
+      "direction": "right"
     },
     {
       "at": 0,
       "actor": "medusa",
-      "action": "play",
-      "clip": "idle"
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "medusa",
+      "action": "freeze",
+      "duration": 4
     },
     {
       "at": 0,
       "actor": "anubis",
-      "action": "set",
-      "channel": "controls.emotion",
-      "value": "dizzy"
+      "action": "play",
+      "clip": "rise"
     },
     {
       "at": 0,
-      "actor": "medusa",
+      "actor": "anubis",
       "action": "set",
       "channel": "controls.emotion",
       "value": "dizzy"
@@ -88,6 +132,12 @@
       "scale": 2.5
     },
     {
+      "at": 1.4,
+      "actor": "anubis",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 3,
       "actor": "anubis",
       "action": "set",
@@ -95,26 +145,41 @@
       "value": "determined"
     },
     {
-      "at": 3,
-      "actor": "medusa",
-      "action": "set",
-      "channel": "controls.emotion",
-      "value": "determined"
+      "at": 3.6,
+      "action": "fx",
+      "type": "dust",
+      "x": 872,
+      "y": 1620,
+      "duration": 0.8,
+      "scale": 1
     },
     {
       "at": 3,
       "actor": "anubis",
       "action": "play",
-      "clip": "stance"
-    },
-    {
-      "at": 3,
-      "actor": "medusa",
-      "action": "play",
-      "clip": "stance"
+      "clip": "power"
     }
   ],
   "tracks": {
+    "actors.anubis.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1.4,
+        310
+      ],
+      [
+        2.6,
+        368,
+        "easeInOut"
+      ],
+      [
+        4,
+        368
+      ]
+    ],
     "props.dust.opacity": [
       [
         0,
@@ -127,6 +192,163 @@
       [
         3.8,
         0.15
+      ]
+    ],
+    "props.crust.scale": [
+      [
+        0,
+        [
+          1,
+          0.72
+        ]
+      ],
+      [
+        3.5,
+        [
+          1,
+          0.88
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          0.88
+        ]
+      ]
+    ],
+    "props.crust.opacity": [
+      [
+        0,
+        0.97
+      ],
+      [
+        4,
+        0.97
+      ]
+    ],
+    "props.cracks.opacity": [
+      [
+        0,
+        0.25
+      ],
+      [
+        2,
+        0.7
+      ],
+      [
+        4,
+        0.95
+      ]
+    ],
+    "props.cracks.scale": [
+      [
+        0,
+        [
+          1,
+          0.72
+        ]
+      ],
+      [
+        3.5,
+        [
+          1,
+          0.88
+        ]
+      ],
+      [
+        4,
+        [
+          1,
+          0.88
+        ]
+      ]
+    ],
+    "props.fragment.y": [
+      [
+        0,
+        1290
+      ],
+      [
+        2.8,
+        1290
+      ],
+      [
+        3.6,
+        1610,
+        "easeIn"
+      ],
+      [
+        4,
+        1610
+      ]
+    ],
+    "props.fragment.x": [
+      [
+        0,
+        838
+      ],
+      [
+        2.8,
+        838
+      ],
+      [
+        3.6,
+        872
+      ],
+      [
+        4,
+        872
+      ]
+    ],
+    "props.fragment.rotation": [
+      [
+        0,
+        0
+      ],
+      [
+        2.8,
+        0
+      ],
+      [
+        3.6,
+        130
+      ],
+      [
+        4,
+        130
+      ]
+    ],
+    "props.fragment.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        2.7,
+        0
+      ],
+      [
+        2.85,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "props.stoneDust.opacity": [
+      [
+        0,
+        0.5
+      ],
+      [
+        3.6,
+        0.35
+      ],
+      [
+        4,
+        0.5
       ]
     ]
   }

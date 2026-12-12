@@ -54,6 +54,18 @@
   "script": [
     {
       "at": 0,
+      "actor": "anubis",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "medusa",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
       "actor": "medusa",
       "action": "play",
       "clip": "power"
@@ -62,7 +74,7 @@
       "at": 0,
       "actor": "anubis",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 1.5,
@@ -72,12 +84,6 @@
       "anchor": "head",
       "duration": 0.7,
       "scale": 1.6
-    },
-    {
-      "at": 2,
-      "actor": "anubis",
-      "action": "play",
-      "clip": "scared"
     },
     {
       "at": 2.2,
@@ -98,6 +104,18 @@
       "scale": 1.5
     },
     {
+      "at": 2.2,
+      "actor": "anubis",
+      "action": "play",
+      "clip": "knocked"
+    },
+    {
+      "at": 2.7,
+      "actor": "anubis",
+      "action": "play",
+      "clip": "power"
+    },
+    {
       "at": 1.2,
       "action": "camera",
       "x": 700,
@@ -115,10 +133,57 @@
     }
   ],
   "tracks": {
+    "actors.medusa.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.2,
+        770
+      ],
+      [
+        1.5,
+        738,
+        "easeOut"
+      ],
+      [
+        4.5,
+        738
+      ]
+    ],
+    "actors.anubis.x": [
+      [
+        0,
+        310
+      ],
+      [
+        2.2,
+        310
+      ],
+      [
+        2.45,
+        282,
+        "easeOut"
+      ],
+      [
+        2.8,
+        282
+      ],
+      [
+        3.3,
+        310,
+        "easeInOut"
+      ],
+      [
+        4.5,
+        310
+      ]
+    ],
     "props.gaze.x": [
       [
         1.5,
-        662
+        632
       ],
       [
         2.2,
@@ -133,6 +198,16 @@
       [
         2.2,
         1300
+      ]
+    ],
+    "props.gaze.scale": [
+      [
+        1.5,
+        0.7
+      ],
+      [
+        2.2,
+        1.35
       ]
     ],
     "props.gaze.opacity": [

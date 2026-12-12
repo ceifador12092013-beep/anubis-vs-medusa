@@ -46,6 +46,18 @@
     {
       "at": 0,
       "actor": "anubis",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "medusa",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "anubis",
       "action": "play",
       "clip": "power"
     },
@@ -95,5 +107,37 @@
       "zoom": 0.92,
       "duration": 4
     }
-  ]
+  ],
+  "tracks": {
+    "actors.anubis.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1,
+        345,
+        "easeInOut"
+      ],
+      [
+        4,
+        345
+      ]
+    ],
+    "actors.medusa.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1,
+        738,
+        "easeInOut"
+      ],
+      [
+        4,
+        738
+      ]
+    ]
+  }
 }

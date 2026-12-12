@@ -32,9 +32,17 @@
       "id": "mirror",
       "art": "<g>\n<circle r=\"105\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"5\"/>\n<circle r=\"88\" fill=\"#dfe3ea\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<path d=\"M-60 -30 L-10 -70 L30 -20\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.9\" fill=\"none\"/>\n<path d=\"M-20 50 L40 10\" stroke=\"#ffffff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.7\" fill=\"none\"/>\n<circle r=\"105\" fill=\"none\" stroke=\"#8a6d1a\" stroke-width=\"4\" opacity=\"0.5\"/>\n</g>",
       "x": 430,
-      "y": 1350,
-      "scale": 1,
+      "y": 1520,
+      "scale": 0.6,
       "z": 5
+    },
+    {
+      "id": "gaze",
+      "art": "<g>\n<circle r=\"95\" fill=\"#39ff6a\" opacity=\"0.15\"/>\n<polyline points=\"-95,10 -55,-25 -25,15 15,-30 55,5 95,-15\" fill=\"none\" stroke=\"#39ff6a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<polyline points=\"-95,10 -55,-25 -25,15 15,-30 55,5 95,-15\" fill=\"none\" stroke=\"#d2ffd9\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"-95\" cy=\"10\" r=\"14\" fill=\"#39ff6a\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<circle cx=\"-95\" cy=\"10\" r=\"6\" fill=\"#0a5c1e\"/>\n</g>",
+      "x": 700,
+      "y": 1386,
+      "scale": 1.1,
+      "z": 6
     }
   ],
   "layers": [
@@ -55,6 +63,18 @@
     {
       "at": 0,
       "actor": "anubis",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "medusa",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "anubis",
       "action": "play",
       "clip": "stance"
     },
@@ -63,6 +83,15 @@
       "actor": "medusa",
       "action": "play",
       "clip": "power"
+    },
+    {
+      "at": 0.2,
+      "action": "fx",
+      "type": "lightning",
+      "actor": "medusa",
+      "anchor": "head",
+      "duration": 0.6,
+      "scale": 1.4
     },
     {
       "at": 0.8,
@@ -101,22 +130,25 @@
       "scale": 1
     },
     {
-      "at": 1.2,
-      "actor": "anubis",
-      "action": "walkTo",
-      "x": 520,
-      "y": 1640,
-      "duration": 2,
-      "clip": "walk"
+      "at": 1.3,
+      "actor": "medusa",
+      "action": "play",
+      "clip": "jump"
     },
     {
-      "at": 1.2,
+      "at": 1.6,
+      "action": "fx",
+      "type": "burst",
+      "x": 745,
+      "y": 1330,
+      "duration": 0.5,
+      "scale": 1.1
+    },
+    {
+      "at": 2,
       "actor": "medusa",
-      "action": "walkTo",
-      "x": 860,
-      "y": 1640,
-      "duration": 2,
-      "clip": "walk"
+      "action": "play",
+      "clip": "stance"
     },
     {
       "at": 3.2,
@@ -124,5 +156,191 @@
       "action": "play",
       "clip": "power"
     }
-  ]
+  ],
+  "tracks": {
+    "actors.anubis.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1.2,
+        310
+      ],
+      [
+        3.2,
+        520,
+        "easeInOut"
+      ],
+      [
+        4,
+        520
+      ]
+    ],
+    "actors.medusa.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.3,
+        770
+      ],
+      [
+        1.7,
+        845,
+        "easeOut"
+      ],
+      [
+        2.2,
+        860,
+        "easeOut"
+      ],
+      [
+        4,
+        860
+      ]
+    ],
+    "actors.medusa.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.3,
+        1640
+      ],
+      [
+        1.55,
+        1510,
+        "easeOut"
+      ],
+      [
+        1.9,
+        1640,
+        "easeIn"
+      ],
+      [
+        4,
+        1640
+      ]
+    ],
+    "props.mirror.x": [
+      [
+        0,
+        430
+      ],
+      [
+        1.2,
+        430
+      ],
+      [
+        3.2,
+        640,
+        "easeInOut"
+      ],
+      [
+        4,
+        640
+      ]
+    ],
+    "props.mirror.y": [
+      [
+        0,
+        1520
+      ],
+      [
+        0.7,
+        1350,
+        "easeOut"
+      ],
+      [
+        4,
+        1350
+      ]
+    ],
+    "props.mirror.scale": [
+      [
+        0,
+        0.6
+      ],
+      [
+        0.7,
+        1,
+        "backOut"
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "props.gaze.x": [
+      [
+        0.2,
+        700
+      ],
+      [
+        0.8,
+        470
+      ],
+      [
+        1.6,
+        745
+      ]
+    ],
+    "props.gaze.y": [
+      [
+        0.2,
+        1386
+      ],
+      [
+        0.8,
+        1350
+      ],
+      [
+        1.6,
+        1330
+      ]
+    ],
+    "props.gaze.rotation": [
+      [
+        0.2,
+        180
+      ],
+      [
+        0.8,
+        180
+      ],
+      [
+        0.9,
+        0
+      ],
+      [
+        1.6,
+        0
+      ]
+    ],
+    "props.gaze.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        0.15,
+        0
+      ],
+      [
+        0.2,
+        1
+      ],
+      [
+        1.6,
+        1
+      ],
+      [
+        1.8,
+        0
+      ]
+    ]
+  }
 }

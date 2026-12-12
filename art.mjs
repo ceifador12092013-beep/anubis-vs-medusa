@@ -202,6 +202,62 @@ export const STONE_DUST = `<g>
 <polygon points="0,20 18,0 26,22 8,30" fill="#6f6c75" stroke="${INK}" stroke-width="2"/>
 </g>`;
 
+// Crosta de pedra da petrificação da Medusa: silhueta de estátua (cabelo de
+// cobras, rosto congelado, braços erguidos, vestido) desenhada a partir da
+// ORIGEM NOS PÉS (0,0) para cima (y negativo, ~540px de altura). Assim, uma
+// track de scale [1, 0.05] -> [1, 1] faz a pedra SUBIR dos pés à cabeça
+// cobrindo a atriz congelada (freeze) por baixo. Facetas cinza + rachaduras
+// escuras deixam a leitura "virou pedra" imediata mesmo em escala parcial.
+export const STONE_CRUST = `<g stroke="${INK}" stroke-width="5" stroke-linejoin="round">
+<path d="M-58 0 L-46 -150 L-62 -300 L-40 -368 L40 -368 L62 -300 L46 -150 L58 0 Z" fill="#8f8c96"/>
+<path d="M-58 0 L-46 -150 L-10 -150 L-6 0 Z" fill="#7d7a84"/>
+<path d="M10 -368 L40 -368 L62 -300 L46 -150 L14 -150 Z" fill="#a3a0a9"/>
+<path d="M-40 -340 L-128 -430 L-104 -462 L-34 -392 Z" fill="#8f8c96"/>
+<path d="M40 -340 L128 -430 L104 -462 L34 -392 Z" fill="#98959f"/>
+<circle cx="-116" cy="-452" r="17" fill="#7d7a84"/>
+<circle cx="116" cy="-452" r="17" fill="#7d7a84"/>
+<ellipse cx="0" cy="-418" rx="46" ry="56" fill="#9a97a3"/>
+<g fill="#83808b">
+<path d="M-44 -448 C-96 -500 -128 -470 -138 -420 C-104 -438 -84 -420 -70 -398 C-92 -452 -60 -470 -40 -462 Z"/>
+<path d="M44 -448 C96 -500 128 -470 138 -420 C104 -438 84 -420 70 -398 C92 -452 60 -470 40 -462 Z"/>
+<path d="M-30 -466 C-52 -528 -18 -548 0 -520 C18 -548 52 -528 30 -466 C14 -484 -14 -484 -30 -466 Z"/>
+</g>
+<g fill="#6f6c75"><circle cx="-126" cy="-428" r="13"/><circle cx="126" cy="-428" r="13"/><circle cx="-58" cy="-500" r="12"/><circle cx="58" cy="-500" r="12"/><circle cx="0" cy="-522" r="13"/></g>
+<g stroke="#3a3840" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M-28 -430 L-12 -424 M12 -424 L28 -430"/>
+<ellipse cx="0" cy="-392" rx="11" ry="15" fill="#5c5a63"/>
+</g>
+<g stroke="#45434c" stroke-width="4" fill="none" stroke-linejoin="round">
+<polyline points="-20,-360 -6,-300 -26,-238 -8,-170 -22,-96 -10,-20"/>
+<polyline points="-6,-300 34,-268 28,-210"/>
+<polyline points="-26,-238 -52,-206"/>
+<polyline points="30,-350 18,-286 42,-224 26,-150 40,-80"/>
+<polyline points="-40,-120 0,-104 44,-126"/>
+<polyline points="-34,-452 -14,-436 -20,-412"/>
+<polyline points="96,-446 74,-420 82,-392"/>
+<polyline points="-96,-446 -74,-420 -82,-392"/>
+</g>
+<g fill="#b5b2ba" opacity="0.8"><polygon points="-38,-330 -14,-344 -20,-306 -40,-296"/><polygon points="16,-196 40,-210 44,-172 20,-164"/><polygon points="-30,-84 -8,-96 -4,-58 -28,-50"/></g>
+<ellipse cx="0" cy="-2" rx="86" ry="14" fill="#6f6c75"/>
+</g>`;
+
+// Fragmento de pedra que se solta da estátua e cai (track y + rotation).
+export const STONE_FRAGMENT = `<g stroke="${INK}" stroke-width="4" stroke-linejoin="round">
+<polygon points="-34,-26 22,-40 40,6 8,38 -30,24" fill="#8f8c96"/>
+<polygon points="-34,-26 22,-40 6,-4 -18,2" fill="#a3a0a9"/>
+<polyline points="-18,2 6,-4 8,38" fill="none" stroke="#45434c" stroke-width="3.5"/>
+</g>`;
+
+// Rachaduras extras sobre a crosta (opacity cresce conforme ela racha).
+export const STONE_CRACKS = `<g stroke="#2e2c34" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<polyline points="0,-500 -16,-440 8,-392 -12,-330 16,-272 -6,-204 14,-140 -8,-70 4,-8"/>
+<polyline points="8,-392 52,-362 44,-316"/>
+<polyline points="-12,-330 -54,-300 -46,-252"/>
+<polyline points="16,-272 58,-244"/>
+<polyline points="-6,-204 -50,-178"/>
+<polyline points="14,-140 52,-112 44,-66"/>
+</g>`;
+
 // ---- Text overlays ----
 export function bigText(lines, { y = 500, size = 110, gap = 130, fill = YELLOW, stroke = "#111111", sw = 12 } = {}) {
   const ts = lines.map((t, i) =>

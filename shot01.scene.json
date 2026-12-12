@@ -14,14 +14,14 @@
     {
       "id": "anubis",
       "character": "anubis",
-      "x": 310,
+      "x": 210,
       "y": 1640,
       "scale": 1.35
     },
     {
       "id": "medusa",
       "character": "medusa",
-      "x": 770,
+      "x": 870,
       "y": 1640,
       "scale": 1.2,
       "flip": true
@@ -95,6 +95,18 @@
     {
       "at": 0,
       "actor": "anubis",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "medusa",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "anubis",
       "action": "play",
       "clip": "stance"
     },
@@ -146,5 +158,37 @@
       "zoom": 1.05,
       "duration": 1.5
     }
-  ]
+  ],
+  "tracks": {
+    "actors.anubis.x": [
+      [
+        0,
+        210
+      ],
+      [
+        1.2,
+        310,
+        "easeOut"
+      ],
+      [
+        4.5,
+        310
+      ]
+    ],
+    "actors.medusa.x": [
+      [
+        0,
+        870
+      ],
+      [
+        1.2,
+        770,
+        "easeOut"
+      ],
+      [
+        4.5,
+        770
+      ]
+    ]
+  }
 }
