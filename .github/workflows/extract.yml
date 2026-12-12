@@ -1,0 +1,35 @@
+name: Extract ZIP corrigido
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair zip corrigido na raiz e commitar
+        run: |
+          set -euxo pipefail
+          rm -rf /tmp/extract && mkdir -p /tmp/extract
+          unzip -o anubis-vs-medusa-codigo-corrigido.zip -d /tmp/extract
+          if [ -z "$(find /tmp/extract -maxdepth 1 -type f -print -quit)" ] && [ "$(find /tmp/extract -maxdepth 1 -type d | wc -l)" -eq 2 ]; then
+            inner=$(find /tmp/extract -mindepth 1 -maxdepth 1 -type d)
+            cp -a "$inner"/. /tmp/extract/
+            rm -rf "$inner"
+          fi
+          ls -la /tmp/extract
+          test -f /tmp/extract/.github/workflows/render.yml
+          cp -a /tmp/extract/. .
+          rm -f .github/workflows/extract.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Versao corrigida: cajado na mao, petrificacao progressiva, efeitos por cor, CTA nova (sem audio, 62,5s, legendas)"
+          git push
+      - name: Disparar renderizacao da versao corrigida
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run render.yml --ref main
