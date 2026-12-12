@@ -30,12 +30,28 @@
   "props": [
     {
       "id": "staff",
-      "art": "<g>\n<rect x=\"-7\" y=\"-190\" width=\"14\" height=\"380\" rx=\"5\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<rect x=\"-7\" y=\"-60\" width=\"14\" height=\"16\" fill=\"#8a6d1a\"/>\n<rect x=\"-7\" y=\"60\" width=\"14\" height=\"16\" fill=\"#8a6d1a\"/>\n<ellipse cx=\"0\" cy=\"-228\" rx=\"26\" ry=\"32\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"11\"/>\n<path d=\"M0 -196 L0 -150 M-22 -176 L22 -176\" stroke=\"#c9a227\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n<ellipse cx=\"0\" cy=\"-228\" rx=\"26\" ry=\"32\" fill=\"none\" stroke=\"#8a6d1a\" stroke-width=\"3\"/>\n<path d=\"M-14 -262 L-20 -300 L-2 -278 Z\" fill=\"#14141c\" stroke=\"#241f2e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<path d=\"M14 -262 L20 -300 L2 -278 Z\" fill=\"#14141c\" stroke=\"#241f2e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<path d=\"M0 190 L-11 232 L0 220 L11 232 Z\" fill=\"#8a6d1a\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n</g>",
-      "x": 555,
-      "y": 1360,
-      "scale": 1,
-      "rotation": -25,
+      "art": "<g>\n<rect x=\"-7\" y=\"-190\" width=\"14\" height=\"380\" rx=\"5\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<rect x=\"-7\" y=\"60\" width=\"14\" height=\"16\" fill=\"#8a6d1a\"/>\n<g stroke=\"#14141c\" stroke-width=\"5\"><path d=\"M-8 -92 L8 -78 M-8 -76 L8 -62 M-8 -60 L8 -46 M-8 -44 L8 -30\"/></g>\n<rect x=\"-9\" y=\"-98\" width=\"18\" height=\"8\" fill=\"#14141c\"/>\n<rect x=\"-9\" y=\"-28\" width=\"18\" height=\"8\" fill=\"#14141c\"/>\n<circle cx=\"0\" cy=\"-210\" r=\"62\" fill=\"#ffd23f\" opacity=\"0.14\"/>\n<ellipse cx=\"0\" cy=\"-228\" rx=\"26\" ry=\"32\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"11\"/>\n<path d=\"M0 -196 L0 -150 M-22 -176 L22 -176\" stroke=\"#c9a227\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n<ellipse cx=\"0\" cy=\"-228\" rx=\"26\" ry=\"32\" fill=\"none\" stroke=\"#8a6d1a\" stroke-width=\"3\"/>\n<path d=\"M-14 -262 L-20 -300 L-2 -278 Z\" fill=\"#14141c\" stroke=\"#241f2e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<path d=\"M14 -262 L20 -300 L2 -278 Z\" fill=\"#14141c\" stroke=\"#241f2e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<path d=\"M0 190 L-11 232 L0 220 L11 232 Z\" fill=\"#8a6d1a\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n</g>",
+      "x": 380,
+      "y": 1350,
+      "scale": 1.12,
       "z": 5
+    },
+    {
+      "id": "arc",
+      "art": "<g>\n<path d=\"M-120 90 A150 150 0 0 1 90 -120 L60 -86 A112 112 0 0 0 -86 60 Z\" fill=\"#ffd23f\" opacity=\"0.9\"/>\n<path d=\"M-96 108 A168 168 0 0 1 108 -96\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.65\"/>\n<path d=\"M-70 96 A132 132 0 0 1 96 -70\" fill=\"none\" stroke=\"#fff3c4\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<g fill=\"#ffd23f\"><polygon points=\"96,-132 104,-108 128,-104 108,-92 112,-68 96,-86 78,-70 82,-94 60,-104 84,-110\"/><circle cx=\"-118\" cy=\"70\" r=\"7\"/><circle cx=\"70\" cy=\"-118\" r=\"6\"/></g>\n</g>",
+      "x": 620,
+      "y": 1280,
+      "scale": 1.35,
+      "rotation": -40,
+      "z": 6
+    },
+    {
+      "id": "sand",
+      "art": "<g fill=\"none\" stroke-linecap=\"round\">\n<path d=\"M-150 26 A150 34 0 0 1 150 26\" stroke=\"#d9b96a\" stroke-width=\"13\" opacity=\"0.85\"/>\n<path d=\"M-112 6 A112 26 0 0 1 112 6\" stroke=\"#c9a227\" stroke-width=\"10\" opacity=\"0.8\"/>\n<path d=\"M-74 -12 A74 18 0 0 1 74 -12\" stroke=\"#e8d28a\" stroke-width=\"8\" opacity=\"0.85\"/>\n<g fill=\"#d9b96a\"><circle cx=\"-132\" cy=\"-6\" r=\"6\"/><circle cx=\"126\" cy=\"-16\" r=\"5\"/><circle cx=\"-58\" cy=\"-34\" r=\"5\"/><circle cx=\"64\" cy=\"-40\" r=\"4\"/></g>\n</g>",
+      "x": 560,
+      "y": 1625,
+      "scale": 1.15,
+      "z": 6
     }
   ],
   "layers": [
@@ -53,6 +69,30 @@
     }
   ],
   "script": [
+    {
+      "at": 0,
+      "actor": "anubis",
+      "action": "grab",
+      "prop": "staff",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -62
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -300
+          ],
+          "angle": -68,
+          "fixed": true
+        }
+      ]
+    },
     {
       "at": 0,
       "actor": "anubis",
@@ -93,20 +133,13 @@
     {
       "at": 1.6,
       "action": "fx",
-      "type": "lightning",
-      "x": 685,
-      "y": 1330,
-      "duration": 0.6,
-      "scale": 1.5
-    },
-    {
-      "at": 1.6,
-      "action": "fx",
       "type": "impact",
       "x": 685,
       "y": 1330,
       "duration": 0.6,
-      "scale": 1.4
+      "scale": 1.5,
+      "color": "#c9a227",
+      "fill": "#ffd23f"
     },
     {
       "at": 1.6,
@@ -115,25 +148,20 @@
       "x": 685,
       "y": 1330,
       "duration": 0.6,
-      "scale": 1.5
+      "scale": 1.4,
+      "color": "#c9a227",
+      "fill": "#ffd23f"
     },
     {
       "at": 1.6,
       "action": "fx",
-      "type": "stars",
-      "x": 685,
-      "y": 1330,
-      "duration": 0.6,
-      "scale": 1.3
-    },
-    {
-      "at": 2,
-      "action": "fx",
-      "type": "lightning",
-      "x": 685,
-      "y": 1330,
-      "duration": 0.5,
-      "scale": 1.2
+      "type": "shockwave",
+      "x": 640,
+      "y": 1580,
+      "duration": 0.8,
+      "scale": 1.6,
+      "color": "#c9a227",
+      "fill": "#d9b96a"
     },
     {
       "at": 1.7,
@@ -223,70 +251,64 @@
         745
       ]
     ],
-    "props.staff.x": [
+    "props.arc.opacity": [
       [
         0,
-        555
+        0
       ],
       [
-        1,
-        555
+        1.35,
+        0
+      ],
+      [
+        1.6,
+        1
+      ],
+      [
+        2.05,
+        0
+      ]
+    ],
+    "props.arc.rotation": [
+      [
+        1.35,
+        -80
+      ],
+      [
+        1.85,
+        35
+      ]
+    ],
+    "props.sand.x": [
+      [
+        0,
+        480
       ],
       [
         1.45,
-        665
-      ],
-      [
-        1.6,
-        700
-      ],
-      [
-        2.2,
-        665
+        600
       ],
       [
         4.5,
-        640
+        565
       ]
     ],
-    "props.staff.y": [
+    "props.sand.opacity": [
       [
         0,
-        1360
+        0.3
       ],
       [
         1.45,
-        1320
+        0.95
       ],
       [
-        1.6,
-        1300
-      ],
-      [
-        4.5,
-        1340
-      ]
-    ],
-    "props.staff.rotation": [
-      [
-        0,
-        -25
-      ],
-      [
-        1.3,
-        -25
-      ],
-      [
-        1.6,
-        -88
-      ],
-      [
-        2.2,
-        -55
+        3,
+        0.5
       ],
       [
         4.5,
-        -40
+        0.25
       ]
     ]
   }

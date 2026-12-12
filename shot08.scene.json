@@ -27,7 +27,56 @@
       "flip": true
     }
   ],
-  "props": [],
+  "props": [
+    {
+      "id": "staff",
+      "art": "<g>\n<rect x=\"-7\" y=\"-190\" width=\"14\" height=\"380\" rx=\"5\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<rect x=\"-7\" y=\"60\" width=\"14\" height=\"16\" fill=\"#8a6d1a\"/>\n<g stroke=\"#14141c\" stroke-width=\"5\"><path d=\"M-8 -92 L8 -78 M-8 -76 L8 -62 M-8 -60 L8 -46 M-8 -44 L8 -30\"/></g>\n<rect x=\"-9\" y=\"-98\" width=\"18\" height=\"8\" fill=\"#14141c\"/>\n<rect x=\"-9\" y=\"-28\" width=\"18\" height=\"8\" fill=\"#14141c\"/>\n<circle cx=\"0\" cy=\"-210\" r=\"62\" fill=\"#ffd23f\" opacity=\"0.14\"/>\n<ellipse cx=\"0\" cy=\"-228\" rx=\"26\" ry=\"32\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"11\"/>\n<path d=\"M0 -196 L0 -150 M-22 -176 L22 -176\" stroke=\"#c9a227\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n<ellipse cx=\"0\" cy=\"-228\" rx=\"26\" ry=\"32\" fill=\"none\" stroke=\"#8a6d1a\" stroke-width=\"3\"/>\n<path d=\"M-14 -262 L-20 -300 L-2 -278 Z\" fill=\"#14141c\" stroke=\"#241f2e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<path d=\"M14 -262 L20 -300 L2 -278 Z\" fill=\"#14141c\" stroke=\"#241f2e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<path d=\"M0 190 L-11 232 L0 220 L11 232 Z\" fill=\"#8a6d1a\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n</g>",
+      "x": 380,
+      "y": 1350,
+      "scale": 1.12,
+      "z": 5
+    },
+    {
+      "id": "soul1",
+      "art": "<g>\n<path d=\"M0 -52 C26 -22 34 4 24 30 C16 50 -16 50 -24 30 C-34 4 -26 -22 0 -52 Z\" fill=\"#bfe3ff\" opacity=\"0.9\"/>\n<path d=\"M0 -30 C14 -12 18 4 12 20 C7 32 -7 32 -12 20 C-18 4 -14 -12 0 -30 Z\" fill=\"#ffd23f\" opacity=\"0.9\"/>\n<circle cx=\"-8\" cy=\"2\" r=\"4\" fill=\"#1d2f5e\"/><circle cx=\"8\" cy=\"2\" r=\"4\" fill=\"#1d2f5e\"/>\n<path d=\"M-24 34 Q-12 48 0 38 Q12 48 24 34 L18 54 Q0 44 -18 54 Z\" fill=\"#8fc7f2\" opacity=\"0.85\"/>\n</g>",
+      "x": 190,
+      "y": 1420,
+      "scale": 0.75,
+      "z": 6
+    },
+    {
+      "id": "soul2",
+      "art": "<g>\n<path d=\"M0 -52 C26 -22 34 4 24 30 C16 50 -16 50 -24 30 C-34 4 -26 -22 0 -52 Z\" fill=\"#bfe3ff\" opacity=\"0.9\"/>\n<path d=\"M0 -30 C14 -12 18 4 12 20 C7 32 -7 32 -12 20 C-18 4 -14 -12 0 -30 Z\" fill=\"#ffd23f\" opacity=\"0.9\"/>\n<circle cx=\"-8\" cy=\"2\" r=\"4\" fill=\"#1d2f5e\"/><circle cx=\"8\" cy=\"2\" r=\"4\" fill=\"#1d2f5e\"/>\n<path d=\"M-24 34 Q-12 48 0 38 Q12 48 24 34 L18 54 Q0 44 -18 54 Z\" fill=\"#8fc7f2\" opacity=\"0.85\"/>\n</g>",
+      "x": 465,
+      "y": 1460,
+      "scale": 0.55,
+      "z": 6
+    },
+    {
+      "id": "sand",
+      "art": "<g fill=\"none\" stroke-linecap=\"round\">\n<path d=\"M-150 26 A150 34 0 0 1 150 26\" stroke=\"#d9b96a\" stroke-width=\"13\" opacity=\"0.85\"/>\n<path d=\"M-112 6 A112 26 0 0 1 112 6\" stroke=\"#c9a227\" stroke-width=\"10\" opacity=\"0.8\"/>\n<path d=\"M-74 -12 A74 18 0 0 1 74 -12\" stroke=\"#e8d28a\" stroke-width=\"8\" opacity=\"0.85\"/>\n<g fill=\"#d9b96a\"><circle cx=\"-132\" cy=\"-6\" r=\"6\"/><circle cx=\"126\" cy=\"-16\" r=\"5\"/><circle cx=\"-58\" cy=\"-34\" r=\"5\"/><circle cx=\"64\" cy=\"-40\" r=\"4\"/></g>\n</g>",
+      "x": 345,
+      "y": 1625,
+      "scale": 1.1,
+      "z": 6
+    },
+    {
+      "id": "venom",
+      "art": "<g>\n<ellipse cx=\"0\" cy=\"0\" rx=\"86\" ry=\"42\" fill=\"#2f7a2a\" opacity=\"0.55\"/>\n<ellipse cx=\"-38\" cy=\"-14\" rx=\"48\" ry=\"28\" fill=\"#57b34e\" opacity=\"0.6\"/>\n<g fill=\"#39ff6a\"><path d=\"M-64 18 q10 22 0 34 q-10 -12 0 -34\"/><path d=\"M-8 28 q12 26 0 40 q-12 -14 0 -40\"/><path d=\"M52 16 q10 22 0 34 q-10 -12 0 -34\"/></g>\n<g fill=\"#d2ffd9\"><circle cx=\"-30\" cy=\"-24\" r=\"6\"/><circle cx=\"26\" cy=\"-30\" r=\"5\"/><circle cx=\"58\" cy=\"-8\" r=\"4\"/></g>\n</g>",
+      "x": 760,
+      "y": 1500,
+      "scale": 1,
+      "z": 6
+    },
+    {
+      "id": "eyeRings",
+      "art": "<g fill=\"none\" stroke=\"#39ff6a\">\n<circle r=\"34\" stroke-width=\"9\" opacity=\"0.95\"/>\n<circle r=\"62\" stroke-width=\"8\" opacity=\"0.7\"/>\n<circle r=\"92\" stroke-width=\"7\" opacity=\"0.45\"/>\n<circle r=\"124\" stroke-width=\"6\" opacity=\"0.25\"/>\n<circle r=\"13\" fill=\"#39ff6a\" stroke=\"none\"/>\n<circle r=\"6\" fill=\"#d2ffd9\" stroke=\"none\"/>\n</g>",
+      "x": 672,
+      "y": 1245,
+      "scale": 0.5,
+      "z": 6
+    }
+  ],
   "layers": [
     {
       "id": "arena",
@@ -43,6 +92,30 @@
     }
   ],
   "script": [
+    {
+      "at": 0,
+      "actor": "anubis",
+      "action": "grab",
+      "prop": "staff",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -62
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -300
+          ],
+          "angle": -84,
+          "fixed": true
+        }
+      ]
+    },
     {
       "at": 0,
       "actor": "anubis",
@@ -68,22 +141,35 @@
       "clip": "power"
     },
     {
-      "at": 1,
+      "at": 0.6,
       "action": "fx",
-      "type": "lightning",
+      "type": "aura",
       "actor": "anubis",
-      "anchor": "hand",
-      "duration": 0.8,
-      "scale": 1.3
+      "duration": 3.2,
+      "scale": 1.35,
+      "color": "#14141c",
+      "fill": "#ffd23f"
     },
     {
-      "at": 1.2,
+      "at": 0.8,
       "action": "fx",
-      "type": "lightning",
+      "type": "aura",
       "actor": "medusa",
-      "anchor": "head",
-      "duration": 0.8,
-      "scale": 1.3
+      "duration": 3.2,
+      "scale": 1.3,
+      "color": "#2f7a2a",
+      "fill": "#39ff6a"
+    },
+    {
+      "at": 1,
+      "action": "fx",
+      "type": "sparkle",
+      "actor": "anubis",
+      "anchor": "hand",
+      "duration": 1.2,
+      "scale": 1.3,
+      "color": "#c9a227",
+      "fill": "#ffd23f"
     },
     {
       "at": 0,
@@ -137,6 +223,96 @@
       [
         4,
         738
+      ]
+    ],
+    "props.soul1.y": [
+      [
+        0,
+        1420
+      ],
+      [
+        4,
+        1140
+      ]
+    ],
+    "props.soul2.y": [
+      [
+        0,
+        1460
+      ],
+      [
+        4,
+        1200
+      ]
+    ],
+    "props.soul1.opacity": [
+      [
+        0,
+        0.9
+      ],
+      [
+        4,
+        0.4
+      ]
+    ],
+    "props.soul2.opacity": [
+      [
+        0,
+        0.8
+      ],
+      [
+        4,
+        0.35
+      ]
+    ],
+    "props.venom.opacity": [
+      [
+        0,
+        0.35
+      ],
+      [
+        2,
+        0.9
+      ],
+      [
+        4,
+        0.6
+      ]
+    ],
+    "props.eyeRings.scale": [
+      [
+        0.8,
+        0.4
+      ],
+      [
+        1.8,
+        1.15
+      ],
+      [
+        3.2,
+        1.4
+      ]
+    ],
+    "props.eyeRings.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        0.9,
+        0
+      ],
+      [
+        1.2,
+        0.95
+      ],
+      [
+        3.4,
+        0.8
+      ],
+      [
+        4,
+        0.4
       ]
     ]
   }

@@ -106,8 +106,11 @@ ${crack}
 // Cajado de Anúbis: haste dourada com ankh no topo e cabeça de chacal.
 export const STAFF = `<g>
 <rect x="-7" y="-190" width="14" height="380" rx="5" fill="#c9a227" stroke="${INK}" stroke-width="3"/>
-<rect x="-7" y="-60" width="14" height="16" fill="#8a6d1a"/>
 <rect x="-7" y="60" width="14" height="16" fill="#8a6d1a"/>
+<g stroke="#14141c" stroke-width="5"><path d="M-8 -92 L8 -78 M-8 -76 L8 -62 M-8 -60 L8 -46 M-8 -44 L8 -30"/></g>
+<rect x="-9" y="-98" width="18" height="8" fill="#14141c"/>
+<rect x="-9" y="-28" width="18" height="8" fill="#14141c"/>
+<circle cx="0" cy="-210" r="62" fill="${YELLOW}" opacity="0.14"/>
 <ellipse cx="0" cy="-228" rx="26" ry="32" fill="none" stroke="${GOLD}" stroke-width="11"/>
 <path d="M0 -196 L0 -150 M-22 -176 L22 -176" stroke="${GOLD}" stroke-width="11" stroke-linecap="round"/>
 <ellipse cx="0" cy="-228" rx="26" ry="32" fill="none" stroke="${GOLD_DARK}" stroke-width="3"/>
@@ -239,6 +242,9 @@ export const STONE_CRUST = `<g stroke="${INK}" stroke-width="5" stroke-linejoin=
 </g>
 <g fill="#b5b2ba" opacity="0.8"><polygon points="-38,-330 -14,-344 -20,-306 -40,-296"/><polygon points="16,-196 40,-210 44,-172 20,-164"/><polygon points="-30,-84 -8,-96 -4,-58 -28,-50"/></g>
 <ellipse cx="0" cy="-2" rx="86" ry="14" fill="#6f6c75"/>
+<g fill="#7d7a84"><polygon points="-120,0 -84,-26 -52,0"/><polygon points="52,0 88,-30 126,0"/><polygon points="-70,0 -38,-18 -8,0"/><polygon points="16,0 48,-16 76,0"/></g>
+<g stroke="#45434c" stroke-width="3.5" fill="none"><polyline points="-46,-300 -70,-262 -58,-214"/><polyline points="46,-300 70,-262 58,-214"/><polyline points="-58,0 -84,-26 M88,-30 L70,-6"/></g>
+<g fill="#b5b2ba" opacity="0.65"><polygon points="-44,-452 -20,-470 -26,-436 -46,-430"/><polygon points="24,-470 46,-452 44,-428 26,-438"/></g>
 </g>`;
 
 // Fragmento de pedra que se solta da estátua e cai (track y + rotation).
@@ -256,6 +262,101 @@ export const STONE_CRACKS = `<g stroke="#2e2c34" stroke-width="5" fill="none" st
 <polyline points="16,-272 58,-244"/>
 <polyline points="-6,-204 -50,-178"/>
 <polyline points="14,-140 52,-112 44,-66"/>
+</g>`;
+
+
+// ---- Efeitos DIFERENTES por habilidade, na cor do personagem ----
+// Anúbis = dourado/preto (ankh, balança, almas, areia). Medusa = verde
+// venenoso (olhar, cobras, veneno) e cinza pedra (petrificação).
+
+// Arco dourado do golpe de cajado (crescente com rastro).
+export const GOLD_ARC = `<g>
+<path d="M-120 90 A150 150 0 0 1 90 -120 L60 -86 A112 112 0 0 0 -86 60 Z" fill="${YELLOW}" opacity="0.9"/>
+<path d="M-96 108 A168 168 0 0 1 108 -96" fill="none" stroke="${GOLD}" stroke-width="10" stroke-linecap="round" opacity="0.65"/>
+<path d="M-70 96 A132 132 0 0 1 96 -70" fill="none" stroke="#fff3c4" stroke-width="6" stroke-linecap="round"/>
+<g fill="${YELLOW}"><polygon points="96,-132 104,-108 128,-104 108,-92 112,-68 96,-86 78,-70 82,-94 60,-104 84,-110"/><circle cx="-118" cy="70" r="7"/><circle cx="70" cy="-118" r="6"/></g>
+</g>`;
+
+// Alma/espectro do submundo: chama azul-dourada com olhinhos.
+export const SOUL_WISP = `<g>
+<path d="M0 -52 C26 -22 34 4 24 30 C16 50 -16 50 -24 30 C-34 4 -26 -22 0 -52 Z" fill="#bfe3ff" opacity="0.9"/>
+<path d="M0 -30 C14 -12 18 4 12 20 C7 32 -7 32 -12 20 C-18 4 -14 -12 0 -30 Z" fill="#ffd23f" opacity="0.9"/>
+<circle cx="-8" cy="2" r="4" fill="#1d2f5e"/><circle cx="8" cy="2" r="4" fill="#1d2f5e"/>
+<path d="M-24 34 Q-12 48 0 38 Q12 48 24 34 L18 54 Q0 44 -18 54 Z" fill="#8fc7f2" opacity="0.85"/>
+</g>`;
+
+// Redemoinho de areia do deserto aos pés do Anúbis.
+export const SAND_SWIRL = `<g fill="none" stroke-linecap="round">
+<path d="M-150 26 A150 34 0 0 1 150 26" stroke="#d9b96a" stroke-width="13" opacity="0.85"/>
+<path d="M-112 6 A112 26 0 0 1 112 6" stroke="#c9a227" stroke-width="10" opacity="0.8"/>
+<path d="M-74 -12 A74 18 0 0 1 74 -12" stroke="#e8d28a" stroke-width="8" opacity="0.85"/>
+<g fill="#d9b96a"><circle cx="-132" cy="-6" r="6"/><circle cx="126" cy="-16" r="5"/><circle cx="-58" cy="-34" r="5"/><circle cx="64" cy="-40" r="4"/></g>
+</g>`;
+
+// Anéis concêntricos verdes saindo dos olhos da Medusa (olhar de pedra).
+export const EYE_RINGS = `<g fill="none" stroke="${GREEN}">
+<circle r="34" stroke-width="9" opacity="0.95"/>
+<circle r="62" stroke-width="8" opacity="0.7"/>
+<circle r="92" stroke-width="7" opacity="0.45"/>
+<circle r="124" stroke-width="6" opacity="0.25"/>
+<circle r="13" fill="${GREEN}" stroke="none"/>
+<circle r="6" fill="#d2ffd9" stroke="none"/>
+</g>`;
+
+// Gotas/nuvem de veneno verde das cobras.
+export const VENOM = `<g>
+<ellipse cx="0" cy="0" rx="86" ry="42" fill="#2f7a2a" opacity="0.55"/>
+<ellipse cx="-38" cy="-14" rx="48" ry="28" fill="#57b34e" opacity="0.6"/>
+<g fill="#39ff6a"><path d="M-64 18 q10 22 0 34 q-10 -12 0 -34"/><path d="M-8 28 q12 26 0 40 q-12 -14 0 -40"/><path d="M52 16 q10 22 0 34 q-10 -12 0 -34"/></g>
+<g fill="#d2ffd9"><circle cx="-30" cy="-24" r="6"/><circle cx="26" cy="-30" r="5"/><circle cx="58" cy="-8" r="4"/></g>
+</g>`;
+
+// Rastro verde do bote da cobra (arco fino com gotas).
+export const SNAKE_TRAIL = `<g fill="none" stroke-linecap="round">
+<path d="M110 40 C40 70 -40 30 -104 -28" stroke="#39ff6a" stroke-width="11" opacity="0.75"/>
+<path d="M110 58 C44 92 -34 54 -92 2" stroke="#2f7a2a" stroke-width="7" opacity="0.6"/>
+<g fill="#39ff6a" stroke="none"><circle cx="86" cy="66" r="6"/><circle cx="20" cy="74" r="5"/><circle cx="-52" cy="34" r="5"/></g>
+</g>`;
+
+// Clarão do espelho: estrela branca/dourada de raios (reflexo).
+export const MIRROR_FLASH = `<g>
+<g fill="#ffffff"><polygon points="0,-150 16,-34 120,-96 34,-16 150,0 34,16 120,96 16,34 0,150 -16,34 -120,96 -34,16 -150,0 -34,-16 -120,-96 -16,-34"/></g>
+<circle r="46" fill="${YELLOW}" opacity="0.9"/>
+<circle r="24" fill="#ffffff"/>
+</g>`;
+
+// Feixe vertical dourado da balança do julgamento (coluna de luz + pena).
+export const SCALES_BEAM = `<g>
+<polygon points="-34,-320 34,-320 58,320 -58,320" fill="${YELLOW}" opacity="0.35"/>
+<polygon points="-16,-320 16,-320 28,320 -28,320" fill="#fff3c4" opacity="0.75"/>
+<g stroke="${GOLD}" stroke-width="6" stroke-linecap="round"><path d="M-44 -240 L44 -240 M-50 -60 L50 -60 M-56 140 L56 140"/></g>
+<path d="M0 -150 C34 -176 52 -132 36 -96 C24 -68 -6 -82 -4 -116 C-2 -132 -6 -140 0 -150 Z" fill="#ffffff" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="0" cy="318" rx="92" ry="20" fill="${YELLOW}" opacity="0.55"/>
+</g>`;
+
+// Escudo-ankh dourado: Anúbis imune ao olhar (ankh dentro de anel).
+export const ANKH_SHIELD = `<g>
+<circle r="118" fill="${YELLOW}" opacity="0.14"/>
+<circle r="118" fill="none" stroke="${GOLD}" stroke-width="10"/>
+<circle r="100" fill="none" stroke="#fff3c4" stroke-width="4" opacity="0.8"/>
+<ellipse cx="0" cy="-44" rx="30" ry="38" fill="none" stroke="${GOLD}" stroke-width="13"/>
+<path d="M0 -6 L0 84 M-36 28 L36 28" stroke="${GOLD}" stroke-width="13" stroke-linecap="round"/>
+<g fill="${YELLOW}"><circle cx="-118" cy="0" r="8"/><circle cx="118" cy="0" r="8"/><circle cx="0" cy="-118" r="8"/><circle cx="0" cy="118" r="8"/></g>
+</g>`;
+
+// Onda de pedra: anel cinza jagged expandindo da Medusa petrificando.
+export const STONE_WAVE = `<g fill="none" stroke-linejoin="round">
+<polygon points="0,-150 42,-118 96,-132 104,-76 150,-52 128,0 152,54 102,78 92,134 38,116 0,152 -40,116 -94,132 -104,76 -152,50 -128,-2 -150,-56 -100,-78 -90,-134 -38,-116" stroke="#9a97a3" stroke-width="13" opacity="0.9"/>
+<polygon points="0,-104 30,-82 66,-92 72,-52 104,-36 88,0 106,38 70,54 62,94 26,80 0,106 -28,80 -66,92 -72,52 -106,34 -88,-2 -104,-40 -68,-54 -62,-94 -26,-80" stroke="#6f6c75" stroke-width="8" opacity="0.75"/>
+</g>`;
+
+// Frente da petrificação: borda jagged de pedra que sobe pelo corpo
+// (a linha onde a carne vira pedra), com estilhaços e poeira.
+export const PETRI_FRONT = `<g>
+<polygon points="-118,18 -88,-14 -58,10 -30,-20 0,8 30,-22 58,10 88,-14 118,18 104,34 70,20 36,38 0,24 -36,38 -70,20 -104,34" fill="#8f8c96" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#a3a0a9"><polygon points="-80,-2 -58,-26 -44,-2"/><polygon points="18,-6 42,-30 56,-4"/><polygon points="-16,2 4,-20 18,4"/></g>
+<g fill="#9a97a3" opacity="0.85"><ellipse cx="-96" cy="30" rx="34" ry="14"/><ellipse cx="0" cy="42" rx="44" ry="16"/><ellipse cx="96" cy="30" rx="34" ry="14"/></g>
+<g fill="#6f6c75"><circle cx="-52" cy="-34" r="6"/><circle cx="64" cy="-40" r="5"/><circle cx="6" cy="-48" r="4"/></g>
 </g>`;
 
 // ---- Text overlays ----

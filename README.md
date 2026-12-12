@@ -150,7 +150,7 @@ Saída: `anubis-vs-medusa-final.mp4` (1080x1920, 30 fps, com áudio).
 | 09 | 5,0 s | Choque olhar × espelho, explosão, tumba racha; "ELA VIRA PEDRA"; PEDRA 85% |
 | 10 | 4,0 s | Poeira de pedra baixa; "OS DOIS DE PÉ!"; PEDRA 88% |
 | 11 | 4,5 s | Golpe final: Anúbis pesa o coração de Medusa, ela cai de pedra; "NÃO SOBREVIVEU"; PEDRA 92% |
-| 12 | 5,0 s | "ANÚBIS VENCE!" + CTA "COMENTA A DUPLA!"; PEDRA 92% |
+| 12 | 5,0 s | "ANÚBIS VENCE!" + CTA "COMENTA A PRÓXIMA BATALHA!"; PEDRA 92% |
 
 ## Narração v2 (pt-BR, energizante, voz avocado_v2:MAI_03_pt_br, speed 110)
 
